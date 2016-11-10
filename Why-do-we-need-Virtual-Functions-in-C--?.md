@@ -28,8 +28,9 @@ Let's change it a little now so that eat() is called via an intermediate functio
 ```cpp
 //this can go at the top of the main.cpp file
 void func(Animal *xyz) { xyz->eat(); }
-Now our main function is:
 ```
+Now our main function is:
+
 ```cpp
 Animal *animal = new Animal;
 Cat *cat = new Cat;
