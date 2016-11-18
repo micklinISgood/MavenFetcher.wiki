@@ -15,7 +15,7 @@ update bash_profile
 ```
 source ~/.bash_profile
 ```
-You should see version from this command
+You should see version info from this command
 ```
 mvn -v
 ```
