@@ -1,4 +1,4 @@
-Installation, [download](http://maven.apache.org/install.html)
+Installation, [download](http://maven.apache.org/download.cgi)
 ```
 unzip apache-maven-3.3.9-bin.zip
 ```
